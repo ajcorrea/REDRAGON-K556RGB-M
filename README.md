@@ -36,7 +36,7 @@ Também tem tema claro e escuro, e avisa quando sai uma versão nova do programa
 
 ### Como usar
 
-1. Baixe o **[K556Config.exe](https://github.com/ajcorrea/REDRAGON-K556RGB-M/raw/main/download/K556Config.exe)** — não precisa instalar nada.
+1. Baixe o **[K556Config.exe](https://github.com/ajcorrea/REDRAGON-K556RGB-M/releases/latest/download/K556Config.exe)** — não precisa instalar nada.
 2. Conecte o teclado **pelo cabo USB** e feche o configurador do navegador, se estiver aberto.
 3. Abra o programa. Antes de mudar qualquer coisa, clique em **Salvar** para guardar um backup.
 
@@ -112,7 +112,7 @@ It also has light and dark themes, and tells you when a new version of the progr
 
 ### How to use
 
-1. Download **[K556Config.exe](https://github.com/ajcorrea/REDRAGON-K556RGB-M/raw/main/download/K556Config.exe)** — nothing else to install.
+1. Download **[K556Config.exe](https://github.com/ajcorrea/REDRAGON-K556RGB-M/releases/latest/download/K556Config.exe)** — nothing else to install.
 2. Connect the keyboard **with the USB cable** and close the browser configurator if it is open.
 3. Open the program. Before changing anything, click **Salvar** (Save) to keep a backup.
 
