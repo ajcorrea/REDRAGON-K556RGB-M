@@ -1,0 +1,36 @@
+K556 Config — Copyright (c) ajcorrea
+https://github.com/ajcorrea/REDRAGON-K556RGB-M
+
+PORTUGUÊS
+---------
+Este programa é gratuito. Você pode usá-lo, copiá-lo e distribuí-lo gratuitamente, desde que:
+
+1. o programa seja distribuído sem modificações, mantendo os créditos do autor;
+2. a página oficial seja indicada: https://github.com/ajcorrea/REDRAGON-K556RGB-M;
+3. o programa não seja vendido nem incluído em produto ou serviço pago.
+
+O código-fonte não faz parte desta distribuição. Todos os direitos não concedidos acima são
+reservados ao autor.
+
+Este é um projeto independente, sem qualquer vínculo com a Redragon. "Redragon" e "K556" são
+marcas de seus respectivos donos.
+
+O PROGRAMA É FORNECIDO "COMO ESTÁ", SEM GARANTIA DE QUALQUER TIPO. O AUTOR NÃO SE RESPONSABILIZA
+POR QUALQUER DANO DECORRENTE DO USO.
+
+ENGLISH
+-------
+This program is free of charge. You may use, copy and redistribute it free of charge, provided that:
+
+1. the program is distributed unmodified, keeping the author's credits;
+2. the official page is indicated: https://github.com/ajcorrea/REDRAGON-K556RGB-M;
+3. the program is not sold or bundled with a paid product or service.
+
+The source code is not part of this distribution. All rights not granted above are reserved by
+the author.
+
+This is an independent project with no affiliation with Redragon. "Redragon" and "K556" are
+trademarks of their respective owners.
+
+THE PROGRAM IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND. THE AUTHOR IS NOT LIABLE FOR ANY
+DAMAGE ARISING FROM ITS USE.
