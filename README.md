@@ -36,13 +36,27 @@ Também tem tema claro e escuro, e avisa quando sai uma versão nova do programa
 
 ### Como usar
 
-1. Baixe o **[K556Config.exe](https://github.com/ajcorrea/REDRAGON-K556RGB-M/raw/main/download/K556Config.exe)** — não precisa instalar nada.
+1. Baixe o **[K556Config.exe](https://github.com/ajcorrea/REDRAGON-K556RGB-M/releases/latest/download/K556Config.exe)** — não precisa instalar nada.
 2. Conecte o teclado **pelo cabo USB** e feche o configurador do navegador, se estiver aberto.
 3. Abra o programa. Antes de mudar qualquer coisa, clique em **Salvar** para guardar um backup.
 
 Não há instalação: é um único arquivo. Como o programa não tem assinatura digital paga, o Windows
 pode mostrar o aviso "O Windows protegeu o computador" na primeira vez — clique em
 **Mais informações → Executar assim mesmo**.
+
+### Segurança
+
+O executável da versão 2.0.14 foi analisado no VirusTotal e nenhum antivírus apontou ameaça:
+**[ver o resultado da análise](https://www.virustotal.com/gui/file-analysis/MThhYjA1NDZiZjQ4ZDFiYTA1NWUxNWZjNDcxMWY2OWQ6MTc5NjgwMjUwOA==)**.
+
+Para conferir que o arquivo que você baixou é exatamente o mesmo, compare o SHA-256
+(no PowerShell: `Get-FileHash K556Config.exe`):
+
+```
+a97f505d3143d84e7437f13c60f7fa6514dc0a2e53d71c81c2124dfeb897bc6e
+```
+
+Baixe sempre por esta página oficial.
 
 Funciona no Windows 10 e 11 (64 bits). O programa só acessa a internet para ver se há firmware ou
 versão nova; nenhum dado seu é enviado.
@@ -98,13 +112,27 @@ It also has light and dark themes, and tells you when a new version of the progr
 
 ### How to use
 
-1. Download **[K556Config.exe](https://github.com/ajcorrea/REDRAGON-K556RGB-M/raw/main/download/K556Config.exe)** — nothing else to install.
+1. Download **[K556Config.exe](https://github.com/ajcorrea/REDRAGON-K556RGB-M/releases/latest/download/K556Config.exe)** — nothing else to install.
 2. Connect the keyboard **with the USB cable** and close the browser configurator if it is open.
 3. Open the program. Before changing anything, click **Salvar** (Save) to keep a backup.
 
 There is no installer: it is a single file. Because the program has no paid digital signature,
 Windows may show "Windows protected your PC" the first time — click
 **More info → Run anyway**.
+
+### Security
+
+The version 2.0.14 executable was scanned on VirusTotal and no antivirus engine flagged it:
+**[see the analysis result](https://www.virustotal.com/gui/file-analysis/MThhYjA1NDZiZjQ4ZDFiYTA1NWUxNWZjNDcxMWY2OWQ6MTc5NjgwMjUwOA==)**.
+
+To check that the file you downloaded is exactly the same one, compare its SHA-256
+(in PowerShell: `Get-FileHash K556Config.exe`):
+
+```
+a97f505d3143d84e7437f13c60f7fa6514dc0a2e53d71c81c2124dfeb897bc6e
+```
+
+Always download from this official page.
 
 Works on Windows 10 and 11 (64-bit). The program only goes online to check for new firmware or a
 new version; none of your data is sent.
