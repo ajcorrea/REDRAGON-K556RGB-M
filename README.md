@@ -36,9 +36,9 @@ Também tem tema claro e escuro, e avisa quando sai uma versão nova do programa
 
 ### Como usar
 
-1. Baixe o programa em **[Releases](https://github.com/ajcorrea/REDRAGON-K556RGB-M/releases/latest)**:
-   - `K556Config.exe` — completo, não precisa instalar nada;
-   - `K556Config-lite.exe` — bem menor, mas precisa do
+1. Baixe o programa:
+   - **[K556Config.exe](https://github.com/ajcorrea/REDRAGON-K556RGB-M/raw/main/download/K556Config.exe)** — completo, não precisa instalar nada;
+   - **[K556Config-lite.exe](https://github.com/ajcorrea/REDRAGON-K556RGB-M/raw/main/download/K556Config-lite.exe)** — bem menor, mas precisa do
      [.NET 8 Desktop Runtime](https://dotnet.microsoft.com/download/dotnet/8.0) instalado.
 2. Conecte o teclado **pelo cabo USB** e feche o configurador do navegador, se estiver aberto.
 3. Abra o programa. Antes de mudar qualquer coisa, clique em **Salvar** para guardar um backup.
@@ -101,9 +101,9 @@ It also has light and dark themes, and tells you when a new version of the progr
 
 ### How to use
 
-1. Download the program from **[Releases](https://github.com/ajcorrea/REDRAGON-K556RGB-M/releases/latest)**:
-   - `K556Config.exe` — complete, nothing else to install;
-   - `K556Config-lite.exe` — much smaller, but needs the
+1. Download the program:
+   - **[K556Config.exe](https://github.com/ajcorrea/REDRAGON-K556RGB-M/raw/main/download/K556Config.exe)** — complete, nothing else to install;
+   - **[K556Config-lite.exe](https://github.com/ajcorrea/REDRAGON-K556RGB-M/raw/main/download/K556Config-lite.exe)** — much smaller, but needs the
      [.NET 8 Desktop Runtime](https://dotnet.microsoft.com/download/dotnet/8.0) installed.
 2. Connect the keyboard **with the USB cable** and close the browser configurator if it is open.
 3. Open the program. Before changing anything, click **Salvar** (Save) to keep a backup.
